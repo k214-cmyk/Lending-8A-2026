@@ -1,0 +1,245 @@
+/* Основні кольори: зелений (#556b2f), світло-зелений (#8fbc8f), сірий (#666), білий (#fff) */
+
+body {
+    margin: 0px;
+    font-family: 'Roboto', sans-serif;
+    color: #333;
+    background-color: #eaeaea;
+    font-size: 16px;
+}
+
+
+.section-main {
+    background-color: #556b2f;
+    padding: 40px 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.section-main-logo {
+    width: 150px;
+}
+
+.section-main-title {
+    margin-top: 40px;
+    margin-bottom: 20px;
+    color: #fff;
+    font-family: 'Lora', serif;
+    font-size: 55px;
+    font-weight: 700;
+}
+
+.section-main-subtitle {
+    margin-bottom: 40px;
+    color: #fff;
+    font-size: 22px;
+    font-weight: 400;
+}
+
+.section-main-button {
+    background-color: #8fbc8f;
+    border: none;
+    border-radius: 25px;
+    color: #fff;
+    font-weight: bold;
+    text-transform: uppercase;
+    padding: 12px 30px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.section-main-button:hover {
+    background-color: #7aa87a;
+}
+
+
+.second-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 100px 120px;
+}
+
+.second-section-img {
+    width: 500px;
+    max-width: 45%;
+    border: 5px solid #556b2f;
+    border-radius: 20px;
+}
+
+.second-section-info {
+    margin-left: 30px;
+    max-width: 600px;
+}
+
+.section-subtitle {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #8fbc8f;
+    font-size: 18px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.section-title {
+    margin-top: 0;
+    margin-bottom: 40px;
+    color: #556b2f;
+    font-size: 32px;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+.second-section-text {
+    margin: 30px 0;
+    color: #666;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+.second-section-name {
+    color: #556b2f;
+    text-transform: capitalize;
+}
+
+.second-section-name2 {
+    color: #8fbc8f;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+
+.third-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 100px 120px;
+}
+
+.third-section-books {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.third-section-book {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px 20px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    width: 180px;
+    text-align: center;
+}
+
+.book-img {
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.book-title {
+    margin-top: 15px;
+    margin-bottom: 5px;
+    color: #556b2f;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.book-author {
+    margin: 2px 0;
+    color: #666;
+    font-size: 15px;
+}
+
+.book-price {
+    margin-top: 10px;
+    margin-bottom: 0;
+    color: #8fbc8f;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+.footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 100px 120px;
+    background-color: #2f4f4f;
+    text-align: center;
+}
+
+.footer-title {
+    color: #fff;
+}
+
+.footer-text {
+    width: 600px;
+    max-width: 100%;
+    color: #8fbc8f;
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.footer-form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.form-title {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    color: #fff;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.form-input {
+    width: 400px;
+    max-width: 90%;
+    height: 40px;
+    color: #fff;
+    background-color: #2f4f4f;
+    border: 1px solid #fff;
+    border-radius: 25px;
+    padding: 0 20px;
+    font-size: 16px;
+    outline: none;
+}
+
+.form-input::placeholder {
+    color: #ccc;
+}
+
+.footer-button {
+    margin-top: 30px;
+    background-color: #8fbc8f;
+    border: none;
+    border-radius: 25px;
+    color: #fff;
+    font-weight: bold;
+    text-transform: uppercase;
+    padding: 12px 35px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.footer-button:hover {
+    background-color: #7aa87a;
+}
